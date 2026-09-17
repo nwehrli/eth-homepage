@@ -16,7 +16,7 @@ timezone:
 
 title: Nicolas Wehrli # the main title
 
-tagline: CS Bachelor Student @ ETH Zurich # it will display as the sub-title
+tagline: Software Engineer | MSc Student @ ETH Zurich # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
   A minimal, responsive and feature-rich Jekyll theme for technical writing.
