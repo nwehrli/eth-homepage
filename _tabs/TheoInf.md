@@ -12,7 +12,7 @@ order: 2
 
 Tuesday 14:15 - 16:00 at ~~LFW B2~~ CAB G59
 
-> Here you can find last year's version of the [summary](..\assets\documents\summaries\Beweisideen101.pdf). 
+> Here you can find last year's version of the [summary]({{ '/assets/documents/summaries/Beweisideen101.pdf' | relative_url }}). 
 Small update for midterm, not significant.
 {: .prompt-info}
 
@@ -20,16 +20,27 @@ If you spot any mistakes, I'm always grateful for a small message pointing it ou
 
 ## Slides
 
-| Week | Keywords                                                        | File                                                            |
-| ---- | --------------------------------------------------------------- | --------------------------------------------------------------- |
-| 01   | Grundbegriffe, Algorithmische Probleme  | [TI24_week01.pdf](..\assets\documents\TheoInf\week01_short.pdf) |
-| 02   | How To Kolmogorov, Endliche Automaten Einführung                | [TI24_week02.pdf](..\assets\documents\TheoInf\week02_short.pdf) |
-| 03   | Endliche Automaten, Nichtregularität: Lemma 3.3, Pumping Lemma  | [TI24_week03.pdf](..\assets\documents\TheoInf\week03_short.pdf) |
-| 04   | Nichtregularität: Pumping Lemma, Kolmogorov Methode, Übungen    | [TI24_week04.pdf](..\assets\documents\TheoInf\week04_short.pdf) |
-| 05   | NEA: Theorie, Mindestanzahl Zustände, Turing Maschinen          | [TI24_week05.pdf](..\assets\documents\TheoInf\week05_short.pdf) |
-| 06   | TM, NTM, Berechenbarkeit: Diagonalisierung                      | [TI24_week06.pdf](..\assets\documents\TheoInf\week06_short.pdf) |
-| 07   | Midterm Preparation, Recap Task Types and Theory                | [TI24_week07.pdf](..\assets\documents\TheoInf\week07_short.pdf) |
-| 08   | Berechenbarkeit: R-Reduktion und EE-Reduktion, Tipps und Tricks | [TI24_week08.pdf](..\assets\documents\TheoInf\week08_short.pdf) |
-| 09   | Satz von Rice: Beweis, EE-Reduktion für L_RE                    | [TI24_week09.pdf](..\assets\documents\TheoInf\week09_short.pdf) |
-| 10   | Komplexitätstheorie                                             | [TI24_week10.pdf](..\assets\documents\TheoInf\week10_short.pdf) |
-| 11   | NP-Vollständigkeit, P-Reduktionen                               | [TI24_week11.pdf](..\assets\documents\TheoInf\week11_short.pdf) |
+{% assign course = site.data.courses.theo_inf %}
+
+<table>
+  <thead>
+    <tr>
+      <th>Week</th>
+      <th>Keywords</th>
+      <th>File</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for week in course.weeks %}
+      {% assign week_url = week.url %}
+      {% unless week_url contains '://' %}
+        {% assign week_url = week_url | relative_url %}
+      {% endunless %}
+      <tr>
+        <td>{{ week.week }}</td>
+        <td>{{ week.keywords }}</td>
+        <td><a href="{{ week_url }}">{{ week.file_label }}</a></td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>

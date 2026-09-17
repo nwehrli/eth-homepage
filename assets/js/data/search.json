@@ -4,17 +4,89 @@ swcache: true
 ---
 
 [
+  {% assign first = true %}
+
   {% for post in site.posts %}
-  {
-    "title": {{ post.title | jsonify }},
-    "url": {{ post.url | relative_url | jsonify }},
-    "categories": {{ post.categories | join: ', ' | jsonify }},
-    "tags": {{ post.tags | join: ', ' | jsonify }},
-    "date": "{{ post.date }}",
-    {% include no-linenos.html content=post.content %}
-    {% assign _content = content | strip_html | strip_newlines %}
-    "snippet": {{ _content | truncate: 200 | jsonify }},
-    "content": {{ _content | jsonify }}
-  }{% unless forloop.last %},{% endunless %}
+    {% unless first %},{% endunless %}
+    {
+      "title": {{ post.title | jsonify }},
+      "url": {{ post.url | relative_url | jsonify }},
+      "categories": {{ post.categories | join: ', ' | jsonify }},
+      "tags": {{ post.tags | join: ', ' | jsonify }},
+      "keywords": {{ post.tags | join: ', ' | jsonify }},
+      "date": "{{ post.date }}",
+      {% include no-linenos.html content=post.content %}
+      {% assign _content = content | strip_html | strip_newlines %}
+      "snippet": {{ _content | truncate: 200 | jsonify }},
+      "content": {{ _content | jsonify }}
+    }
+    {% assign first = false %}
+  {% endfor %}
+
+  {% for tab in site.tabs %}
+    {% unless first %},{% endunless %}
+    {
+      "title": {{ tab.title | jsonify }},
+      "url": {{ tab.url | relative_url | jsonify }},
+      "categories": {{ tab.categories | arrayify | join: ', ' | jsonify }},
+      "tags": {{ tab.tags | arrayify | join: ', ' | jsonify }},
+      "keywords": {{ tab.tags | arrayify | join: ', ' | jsonify }},
+      "date": "",
+      {% include no-linenos.html content=tab.content %}
+      {% assign _content = content | strip_html | strip_newlines %}
+      "snippet": {{ _content | truncate: 200 | jsonify }},
+      "content": {{ _content | jsonify }}
+    }
+    {% assign first = false %}
+  {% endfor %}
+
+  {% for card in site.data.summary_cards %}
+    {% assign card_url = card.file %}
+    {% unless card_url contains '://' %}
+      {% assign card_url = card_url | relative_url %}
+    {% endunless %}
+    {% assign card_keywords = card.keywords | default: '' | join: ' ' %}
+    {% capture card_content %}{{ card.description }} {{ card.categories | join: ' ' }} {{ card_keywords }}{% endcapture %}
+
+    {% unless first %},{% endunless %}
+    {
+      "title": {{ card.title | jsonify }},
+      "url": {{ card_url | jsonify }},
+      "categories": {{ card.categories | join: ', ' | jsonify }},
+      "tags": "summary,document",
+      "keywords": {{ card.keywords | default: '' | join: ', ' | jsonify }},
+      "date": {{ card.date | jsonify }},
+      "snippet": {{ card.description | truncate: 200 | jsonify }},
+      "content": {{ card_content | strip_newlines | jsonify }}
+    }
+    {% assign first = false %}
+  {% endfor %}
+
+  {% for entry in site.data.courses %}
+    {% assign course_key = entry[0] %}
+    {% assign course = entry[1] %}
+    {% for week in course.weeks %}
+      {% if week.url %}
+        {% assign week_url = week.url %}
+        {% assign week_title_suffix = week.keywords | default: week.file_label %}
+        {% unless week_url contains '://' %}
+          {% assign week_url = week_url | relative_url %}
+        {% endunless %}
+        {% capture week_content %}{{ course_key }} {{ course.title }} week {{ week.week }} {{ week.keywords }} {{ week.file_label }}{% endcapture %}
+
+        {% unless first %},{% endunless %}
+        {
+          "title": {{ course.title | append: ' - Week ' | append: week.week | append: ': ' | append: week_title_suffix | jsonify }},
+          "url": {{ week_url | jsonify }},
+          "categories": {{ 'Courses, ' | append: course.title | jsonify }},
+          "tags": "course,week,slides",
+          "keywords": {{ week.keywords | default: '' | jsonify }},
+          "date": "",
+          "snippet": {{ week.keywords | default: week.file_label | jsonify }},
+          "content": {{ week_content | strip_newlines | jsonify }}
+        }
+        {% assign first = false %}
+      {% endif %}
+    {% endfor %}
   {% endfor %}
 ]

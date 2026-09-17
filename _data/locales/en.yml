@@ -18,9 +18,9 @@ tabs:
 
 # the text displayed in the search bar & search results
 search:
-  hint: search
+  hint: search courses, summaries, and topics
   cancel: Cancel
-  no_results: Oops! No results found.
+  no_results: No matches found. Try a course name, week topic, or summary title.
 
 panel:
   lastmod: Recently Updated

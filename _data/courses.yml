@@ -1,0 +1,147 @@
+algo_wahr:
+  title: Algorithms & Probability - Spring 2024
+  weeks:
+    - week: "01"
+      keywords: Grundbegriffe, Zusammenhang, Eulertour/Hamiltonkreis
+      file_label: AnW24_week01.pdf
+      url: https://polybox.ethz.ch/index.php/s/P5bcEgMazkiYeqF
+    - week: "02"
+      keywords: Satz von Dirac, Hamilton DP, TSP, Matchings
+      file_label: AnW24_week02.pdf
+      url: https://polybox.ethz.ch/index.php/s/8PLQ4JKLJWxe5BM
+    - week: "03"
+      keywords: Satz von Hall, Augmentierende Pfade, TSP, Färbung
+      file_label: AnW24_week03.pdf
+      url: https://polybox.ethz.ch/index.php/s/ocqZ3996Rxp6TLi
+    - week: "04"
+      keywords: Hopcroft & Karp, Färbung, Einführung Wahrscheinlichkeit
+      file_label: AnW24_week04.pdf
+      url: https://polybox.ethz.ch/index.php/s/TJaxYExdLitjL6w
+    - week: "05"
+      keywords: Bedingte Wahrscheinlichkeit, Unabhängigkeit, Zufallsvariablen
+      file_label: AnW24_week05.pdf
+      url: https://polybox.ethz.ch/index.php/s/Xa5LsY4674p2JEL
+    - week: "06"
+      keywords: Erwartungswert, Verteilungen, Probability DP
+      file_label: AnW24_week06.pdf
+      url: https://polybox.ethz.ch/index.php/s/aT8ArXdJHT5T6DT
+    - week: "07"
+      keywords: Bedingte ZV, Varianz, Abschätzungen
+      file_label: AnW24_week07.pdf
+      url: https://polybox.ethz.ch/index.php/s/2w7ZgAWCz44eaSK
+    - week: "08"
+      keywords: Randomisierte Algorithmen, Target Shooting, Primzahltest
+      file_label: AnW24_week08.pdf
+      url: https://polybox.ethz.ch/index.php/s/zNP5BCYkwzea6Sg
+    - week: "09"
+      keywords: Smallest Enclosing Circle, Long Paths
+      file_label: AnW24_week09.pdf
+      url: https://polybox.ethz.ch/index.php/s/BH9BmCAFeYCaSXJ
+    - week: "10"
+      keywords: Convex Hull, Jarvis Wrap, Local Repair
+      file_label: AnW24_week10.pdf
+      url: https://polybox.ethz.ch/index.php/s/PgPR7ZTCegeBit9
+    - week: "11"
+      keywords: No lesson, Ascension
+      file_label:
+      url:
+    - week: "12"
+      keywords: Flows, Applications of Flows
+      file_label: AnW24_week12.pdf
+      url: https://polybox.ethz.ch/index.php/s/xmrtEGG3q2D7ZNJ
+    - week: "13"
+      keywords: Randomized MinCut
+      file_label: AnW24_week13.pdf
+      url: https://polybox.ethz.ch/index.php/s/YLArkMHjQ9Q8Lx7
+    - week: "14"
+      keywords: Exam Prep, Big Kahoot
+      file_label: AnW24_week14.pdf
+      url: https://polybox.ethz.ch/index.php/s/7gaS8YfLZo2YMoC
+
+and:
+  title: Algorithms & Datastructures - Autumn 2022
+  weeks:
+    - week: "01"
+      file_label: AnD22_week01.pdf
+      url: /assets/documents/AnD/week01.pdf
+    - week: "02"
+      file_label: AnD22_week02.pdf
+      url: /assets/documents/AnD/week02.pdf
+    - week: "03"
+      file_label: AnD22_week03.pdf
+      url: /assets/documents/AnD/week03.pdf
+    - week: "04"
+      file_label: AnD22_week04.pdf
+      url: /assets/documents/AnD/week04.pdf
+    - week: "05"
+      file_label: AnD22_week05.pdf
+      url: /assets/documents/AnD/week05.pdf
+    - week: "06"
+      file_label: AnD22_week06.pdf
+      url: /assets/documents/AnD/week06.pdf
+    - week: "07"
+      file_label: AnD22_week07.pdf
+      url: /assets/documents/AnD/week07.pdf
+    - week: "08"
+      file_label: AnD22_week08.pdf
+      url: /assets/documents/AnD/week08.pdf
+    - week: "09"
+      file_label: AnD22_week09.pdf
+      url: /assets/documents/AnD/week09.pdf
+    - week: "10"
+      file_label: AnD22_week10.pdf
+      url: /assets/documents/AnD/week10.pdf
+    - week: "11"
+      file_label: AnD22_week11.zip
+      url: /assets/documents/AnD/week11.zip
+    - week: "12"
+      file_label: AnD22_week12.pdf
+      url: /assets/documents/AnD/week12.pdf
+
+theo_inf:
+  title: Theoretical Computer Science - Autumn 2024
+  weeks:
+    - week: "01"
+      keywords: Grundbegriffe, Algorithmische Probleme
+      file_label: TI24_week01.pdf
+      url: /assets/documents/TheoInf/week01_short.pdf
+    - week: "02"
+      keywords: How To Kolmogorov, Endliche Automaten Einführung
+      file_label: TI24_week02.pdf
+      url: /assets/documents/TheoInf/week02_short.pdf
+    - week: "03"
+      keywords: Endliche Automaten, Nichtregularität - Lemma 3.3, Pumping Lemma
+      file_label: TI24_week03.pdf
+      url: /assets/documents/TheoInf/week03_short.pdf
+    - week: "04"
+      keywords: Nichtregularität - Pumping Lemma, Kolmogorov Methode, Übungen
+      file_label: TI24_week04.pdf
+      url: /assets/documents/TheoInf/week04_short.pdf
+    - week: "05"
+      keywords: NEA - Theorie, Mindestanzahl Zustände, Turing Maschinen
+      file_label: TI24_week05.pdf
+      url: /assets/documents/TheoInf/week05_short.pdf
+    - week: "06"
+      keywords: TM, NTM, Berechenbarkeit - Diagonalisierung
+      file_label: TI24_week06.pdf
+      url: /assets/documents/TheoInf/week06_short.pdf
+    - week: "07"
+      keywords: Midterm Preparation, Recap Task Types and Theory
+      file_label: TI24_week07.pdf
+      url: /assets/documents/TheoInf/week07_short.pdf
+    - week: "08"
+      keywords: Berechenbarkeit - R-Reduktion und EE-Reduktion, Tipps und Tricks
+      file_label: TI24_week08.pdf
+      url: /assets/documents/TheoInf/week08_short.pdf
+    - week: "09"
+      keywords: Satz von Rice - Beweis, EE-Reduktion für L_RE
+      file_label: TI24_week09.pdf
+      url: /assets/documents/TheoInf/week09_short.pdf
+    - week: "10"
+      keywords: Komplexitätstheorie
+      file_label: TI24_week10.pdf
+      url: /assets/documents/TheoInf/week10_short.pdf
+    - week: "11"
+      keywords: NP-Vollständigkeit, P-Reduktionen
+      file_label: TI24_week11.pdf
+      url: /assets/documents/TheoInf/week11_short.pdf

@@ -10,6 +10,7 @@
       <div class="post-meta d-flex flex-column flex-sm-row text-muted mt-1 mb-1">
         {categories}
         {tags}
+        {keywords}
       </div>
     </header>
     <p>{snippet}</p>
@@ -24,6 +25,9 @@
     searchInput: document.getElementById('search-input'),
     resultsContainer: document.getElementById('search-results'),
     json: '{{ '/assets/js/data/search.json' | relative_url }}',
+    fuzzy: true,
+    limit: 50,
+    debounceTime: 100,
     searchResultTemplate: '{{ result_elem | strip_newlines }}',
     noResultsText: '{{ not_found }}',
     templateMiddleware: function(prop, value, template) {
@@ -40,6 +44,14 @@
           return `${value}`;
         } else {
           return `<div><i class="fa fa-tag fa-fw"></i>${value}</div>`;
+        }
+      }
+
+      if (prop === 'keywords') {
+        if (value === '') {
+          return `${value}`;
+        } else {
+          return `<div><i class="fas fa-key fa-fw"></i>${value}</div>`;
         }
       }
     }

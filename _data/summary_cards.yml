@@ -1,0 +1,80 @@
+- title: Analysis I
+  description: This was my first LaTex cheatsheet;). It is heavily inspired by other summaries.
+  date: July 2022
+  categories:
+    - Summaries
+    - Analysis
+  keywords:
+    - analysis
+    - calculus
+    - limits
+    - derivatives
+    - integrals
+  file: /assets/documents/summaries/analysis1.pdf
+
+- title: Analysis II
+  description: English cheatsheet for the 3. semester course. Heavy on theory but not lacking exercises.
+  date: January 2023
+  categories:
+    - Summaries
+    - Analysis
+  keywords:
+    - analysis
+    - multivariable
+    - series
+    - vector-calculus
+  file: /assets/documents/summaries/AnalysisII.pdf
+
+- title: Probability & Statistics
+  description: Goes deep into theory but has example exercises in the theory parts. To highlight are the multiple approaches presented to solve Random Variable transformations.
+  date: July 2023
+  categories:
+    - Summaries
+    - Probability
+  keywords:
+    - probability
+    - statistics
+    - random-variables
+    - distributions
+  file: /assets/documents/summaries/WuS.pdf
+
+- title: Algorithms & Probability
+  description: Compendium of all my notes I used while teaching Algorithms & Probability in FS 2023.
+  date: July 2023
+  categories:
+    - Summaries
+    - Probability
+    - Algorithms
+  keywords:
+    - algorithms
+    - probability
+    - anw
+    - graphs
+    - flows
+  file: https://polybox.ethz.ch/index.php/s/PMBZQkEtFmnxADb
+
+- title: Theoretical Computer Science
+  description: Summary compiled from LaTex Slides I used during my exercise sessions in the HS 2023 edition of the course.
+  date: December 2023
+  categories:
+    - Summaries
+    - Theoretical CS
+  keywords:
+    - theoretical-cs
+    - automata
+    - turing-machines
+    - complexity
+  file: /assets/documents/summaries/Beweisideen101.pdf
+
+- title: Information Theory
+  description: Cheatsheet for Information Theory.
+  date: 2024
+  categories:
+    - Summaries
+    - Information Theory
+  keywords:
+    - information-theory
+    - entropy
+    - coding
+    - mutual-information
+  file: /assets/documents/summaries/InfoTheory.pdf

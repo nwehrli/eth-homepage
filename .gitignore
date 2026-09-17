@@ -22,5 +22,8 @@ assets/js/dist
 
 # files
 *.pdf
+!assets/documents/**/*.pdf
+!assets/documents/**/*.zip
+!assets/documents/**/*.java
 *.java
 *.zip
