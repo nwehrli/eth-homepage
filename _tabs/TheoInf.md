@@ -22,7 +22,7 @@ If you spot any mistakes, I'm always grateful for a small message pointing it ou
 
 {% assign course = site.data.courses.theo_inf %}
 
-> Here you can find [slides]({{ '/assets/documents/summaries/extra_lessonhs26.pdf' | relative_url }}) to my substitution lesson in HS26. 
+> Here you can find [slides]({{ '/assets/documents/TheoInf/extra_lessonhs26.pdf' | relative_url }}) to my substitution lesson in HS26. 
 {: .prompt-info}
 
 <table>
